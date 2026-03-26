@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1 - Nocoes Gerais",
+      "type": "shell",
+      "command": "gfortran",
+      "args": ["1_nocoes_gerais.f90", "-o", "1_nocoes_gerais", "&&", "./1_nocoes_gerais"],
+      "group": "build"
+    },
+    {
+      "label": "2 - Identificadores",
+      "type": "shell",
+      "command": "gfortran",
+      "args": ["2_identificadores.f90", "-o", "2_identificadores", "&&", "./2_identificadores"],
+      "group": "build"
+    },
+    {
+      "label": "3 - Fibonacci",
+      "type": "shell",
+      "command": "gfortran",
+      "args": ["3_fibonacci.f90", "-o", "3_fibonacci", "&&", "./3_fibonacci"],
+      "group": "build"
+    },
+    {
+      "label": "4 - Tres enderecos",
+      "type": "shell",
+      "command": "gfortran",
+      "args": ["4_tres_enderecos.f90", "-o", "4_tres_enderecos", "&&", "./4_tres_enderecos"],
+      "group": "build"
+    }
+  ]
+}
